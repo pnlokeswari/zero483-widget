@@ -5,6 +5,13 @@
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/danish-pharma-body-urges-faster-access-to-gene-and-cell-therapies-with-top-three-in-europe-target-the-pharma-letter.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/health-canada-warns-of-very-rare-but-serious-risk-of-vision-loss-with-semaglutide-drugs.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/heartsine-samaritan-pad-350p-360p-500p.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/candel-says-its-planned-prostate-cancer-therapy-filing-found-insufficient-by-fda-timeslive.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/asia-pacific-roundup-hong-kong-joins-ich-as-a-regulatory-member-raps.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/vertex-s-next-big-drug-approval-just-got-pushed-back-should-investors-worry-the-motley-fool.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/fda-dims-candel-s-hopes-of-prostate-cancer-drug-approval-sinking-stock-fierce-biotech.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/aimed-bio-eyes-u-s-drug-approval-as-early-as-2029-seoul-economic-daily.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/review-evaluates-analytical-separation-techniques-for-dextromethorphan-and-bupropion-fixed-dose-formulations-bioengine.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/gene-therapy-analytical-development-summit-opens-tuesday-as-fda-requires-per-lot-potency-testing-tech-times.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -17,6 +24,7 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/how-real-world-data-can-inform-drug-development-health-data-management.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/fda-warns-consumers-after-ibuprofen-recall-over-contamination-cwibc-co-id.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/fda-announces-recall-of-ibuprofen-800-mg-tablets-due-to-metal-contamination-find-out-if-your-medication-is-affected.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/tiziana-life-sciences-reports-no-drug-related-serious-adverse-events-in-foralumab-filing-mugglehead-investment-magazin.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/genetics-wrapped-2026-top-breakthroughs-in-genomic-medicine-dna-today-finance-biggo-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/us-fda-details-deramiocel-trial-deficiencies-in-newly-public-complete-response-letter-pink-sheet.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/what-the-fda-s-reported-voucher-pause-could-mean-for-psilocybin-reviews-in-depression-psychiatric-times.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -47,12 +55,4 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/ibuprofen-recalled-nationwide-over-contaminant-fda-newsnation.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/ibuprofen-tablets-recalled-nationwide-see-affected-product-usa-today.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/commercial-psychedelics-in-the-united-states-an-faq-on-state-programs-fda-approval-and-what-comes-next-vicente-llp.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/polypid-secures-first-fda-approval-for-surgical-site-infections-drug-after-colorectal-surgery-benzinga.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/sickle-cell-disease-modifying-drug-awaiting-fda-approval-labroots.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/novum-iq-syringe-pump.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/health-canada-warns-of-very-rare-but-serious-risk-of-vision-loss-with-semaglutide-drugs.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/heartsine-samaritan-pad-350p-360p-500p.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/alkem-draws-fda-warning-letter-over-dissolution-complaint-handling-lapses-biospace.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert-sioux-city-journal.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/weight-loss-pills-recalled-nationwide-as-fda-issues-highest-risk-warning-newsweek.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
 </urlset>
