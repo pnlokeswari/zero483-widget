@@ -5,6 +5,13 @@
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/level-1-normothermic-i-v-fluid-administration-sets.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/icu-medical-iv-non-dedicated-gravity-administration-sets.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/infinity-acute-care-system-iacs-monitoring-solution.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/ich-q11-drug-substance-guideline-explained-casrai.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/fda-may-delay-bezuclastinib-decision-over-liver-safety-monitoring-requirements-but-the-drug-has-not-been-rejected-medi.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/toddler-snack-bars-elevated-to-fda-s-most-serious-recall-level-fox-9-minneapolis-st-paul.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/gland-pharma-pulls-two-vitamin-k-batches-due-to-shattering-risk-fierce-pharma.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/fda-s-new-guidance-for-drug-delivery-devices-what-pharma-should-know-med-device-online.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/many-animal-drug-studies-continue-years-after-fda-approval-news-medical.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/california-dairies-turns-down-three-fda-requests-for-wider-milk-powder-recall-food-safety-news.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -18,6 +25,7 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/astrazeneca-pharma-india-receives-cdsco-approval-for-datopotamab-deruxtecan-biospectrum-india.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/astrazeneca-wins-cdsco-approvals-for-breast-cancer-drugs-gk-today.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/drug-shortage-penicillin-g-benzathine-injection.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/wuxi-biologics-ireland-facility-reports-latest-ema-approval-contract-pharma.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/wuxi-biologics-secures-ema-approval-to-manufacture-another-commercial-biologic-in-ireland-biopharma-apac.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/cares-act-creates-and-updates-drug-and-medical-device-shortage-requirements-legal-500.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/wuxi-biologics-wins-ema-approval-for-ireland-commercial-manufacturing-securities-io.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -47,12 +55,4 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/roche-wins-fda-approval-for-gazyva-to-treat-the-most-common-form-of-lupus-stat.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/ono-deciphera-plot-swift-launch-following-1st-fda-approval-for-rare-brain-cancer-fierce-pharma.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/drug-shortage-sterile-water-irrigant.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/drug-shortage-dexmedetomidine-hydrochloride-injection.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/km-pharmaceutical-facing-delisting-recalls-11-000-bottles-of-mouthwash-three-months-after-touting-fda-quality-manageme.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/fda-grants-breakthrough-designation-to-pediatric-cancer-drug-sensitivity-test-clinical-lab-products.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/fda-505-b-2-nonprescription-rfi-2026-docket-casrai.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/six-wuxi-biologics-manufacturing-facilities-in-china-pass-ema-gmp-inspection-contract-pharma.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/fope-urges-cdsco-to-reconsider-unresolved-regulatory-issues-discussed-at-last-quarterly-meeting-pharmabiz-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/sun-pharma-aflibercept-gets-cdsco-panel-nod-for-wet-amd-diabetic-retinopathy-other-eye-disorders-medical-dialogues.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/eu-publishes-landmark-pharma-law-cutting-ema-drug-reviews-to-180-days-mlq-ai.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
 </urlset>
