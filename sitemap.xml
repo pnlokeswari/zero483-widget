@@ -5,12 +5,14 @@
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/ema-recommends-10-new-drugs-for-approval-indian-pharma-post.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/aurobindo-pharma-s-curateq-gets-positive-ema-chmp-opinion-for-bevacizumab-biosimilar-bevqolva-medical-dialogues.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/gland-pharma-receives-usfda-approval-for-additional-manufacturing-machine-maker.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/lipfendra-mflusiva-win-chmp-nods-but-merck-kgaa-s-tgct-drug-gets-thumbs-down-firstword-pharma.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/ich-m12-drug-interaction-studies-scope-and-rules-casrai.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/first-drug-approval-expected-soon-news-gov-hk.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/lo-hk-s-new-drug-approval-system-to-ensure-faster-cheaper-care-chinadailyhk.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/cdsco-panel-proposes-nutraceutical-production-in-drug-plants-ehealth-magazine.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/regeneron-s-pasatru-wins-ema-nod-merck-kgaa-s-pimjetmi-falls-to-orphan-exclusivity-pink-sheet.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/merck-kgaa-s-treatment-for-rare-tumor-fails-to-get-eu-backing-bloomberg.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/ema-backs-earlier-access-to-dr-falk-s-yorlivi-beone-s-beqalzi-via-conditional-approval-pink-sheet.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -53,6 +55,4 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/wuxi-biologics-secures-ema-approval-to-manufacture-another-commercial-biologic-in-ireland-biopharma-apac.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/cares-act-creates-and-updates-drug-and-medical-device-shortage-requirements-legal-500.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/wuxi-biologics-wins-ema-approval-for-ireland-commercial-manufacturing-securities-io.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/wuxi-biologics-ireland-site-receives-another-ema-approval-further-expanding-its-commercial-project-portfolio-yahoo-fi.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/extra-strength-muscle-back-pain-relief-with-asa-out-of-specifications-impurity.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
 </urlset>
