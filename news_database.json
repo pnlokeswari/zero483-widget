@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T18:29:35.783804+00:00",
+  "last_updated": "2026-12-14T08:17:41.560172+00:00",
   "total_items": 50,
   "items": [
     {
@@ -126,6 +126,24 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNkJOSUwtc3l1eV9xZk1PYUg4TTZkclZZdUpabFRiSDdxYm1lX3FjVDVHcVZuOGNrTTFKMy03dlRPRGNaOVhINE8ySkZuVEg0QmJLQmx4Zko?oc=5",
       "fetched_at": "2026-12-12T11:30:56.686209+00:00",
+      "is_long_form": false
+    },
+    {
+      "id": "78e60dabe2f1",
+      "title": "NUVB Stock Rises After EU Panel Backs Lung Cancer Drug Approval, Following UK Clearance - Stocktwits",
+      "slug": "nuvb-stock-rises-after-eu-panel-backs-lung-cancer-drug-approval-following-uk-clearance-stocktwits",
+      "date": "2026-12-11",
+      "category": "Drug Approval",
+      "severity": "Low",
+      "summary": "<p>Title: NUVB Stock Rises After EU Panel Backs Lung Cancer Drug Approval, Following UK Clearance - Stocktwits\nSource: Google News\nDate: Fri, 11 Dec 2026 18:33:59 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "NUVB Stock Rises After EU Panel Backs Lung Cancer Drug Approval, Following UK Clearance - Stocktwits",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZXRxY0RvanNManotN2VCNkZYOW5KQ2FVUXo2Smo0V0pTWkxleEJLc1FhV3pBeWpQNEpJMWhtU2pqR2pKcnhHMWZnWUs2U2RTVE9oRXV2TlAtMVVwM3FQZ3l6eVNMZUl4ZVp2ZWNiVVd5RHZDMExNYS14Vmsxakd3UlJZMllTeVF5Z3JLaS0xV05IMUFsSW03cFFoVGZzV2t2b1I5blN1VTF6VE9fYkNkNGs1VVVybFM4dTA2dXZiYzdFYjJyUk9rOW5QT2RRc1pxQmh3Z3ByZWgyRXlLNmpEZnEtMTY?oc=5",
+      "fetched_at": "2026-12-14T08:17:19.704966+00:00",
       "is_long_form": false
     },
     {
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQM0RNWG5McVRfWUxJSVdZUV92MWlsWlliTUdIZUFNUWYtdVh4QmcxYlU0aFNzZTRPcWp1X1ZFMUJPWFdqM3VwdVRNU3BSVE1ZSWNja3d5SHZUcWtqVmtoQkw3eTdjWHZHVm4wbXFpMjFPakU2VFVzT2lnclJta3VxYTJpb3ZSTjBPcGpVdktOaF8wd3FVWnNzbzR4Qmk3ejFydDlLaWV1ZkliSmRIUzJSWGdsUkl5c00tY1cycGgyNkJGTlBXTXZYX3M4bW1pYkR0Y2F3SzZkSGxROFpHS3Uzb2xwNmpjSU8zTnNvNFNQX1BzTUNZQUE?oc=5",
       "fetched_at": "2026-12-08T08:36:27.822827+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "914f18837b81",
-      "title": "WuXi Biologics Wins EMA Approval for Ireland Commercial Manufacturing - Securities.io",
-      "slug": "wuxi-biologics-wins-ema-approval-for-ireland-commercial-manufacturing-securities-io",
-      "date": "2026-12-07",
-      "category": "Drug Approval",
-      "severity": "Low",
-      "summary": "<p>Title: WuXi Biologics Wins EMA Approval for Ireland Commercial Manufacturing - Securities.io\nSource: European Medicines Agency\nDate: Mon, 07 Dec 2026 09:38:07 GMT</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "WuXi Biologics Wins EMA Approval for Ireland Commercial Manufacturing - Securities.io",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd09VcVBlN2RYX3REZERrQXBMTC1rUTNobEJqS3lWS2xGUXpvbEN4SjZrVjBLTlFuSUo3VFhuRmFRUzBVb0Q5Z3Q2eGI1R1FSU1FabTdIVkhlUTA2NjI1dlZqUE1zX1dpUjI4dEtjNlY1WFQtelY1SnBlVGlhWDBBN3NmTmd0ZzhCMkhIU1JGRGVwUkNVUnh3UlJiTXg?oc=5",
-      "fetched_at": "2026-12-07T23:19:20.401839+00:00",
       "is_long_form": false
     }
   ]
