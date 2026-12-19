@@ -5,6 +5,11 @@
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/hansa-biopharma-wins-ema-validation-for-full-eu-approval-of-idefirix-investing-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/infinity-ammonia-reagent-for-beckman-coulter-au-chemistry-analyzers.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/closed-system-transfer-device-administration-sets.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/gni-summary-of-q-a-session-regarding-the-new-drug-approval-of-conpraytm-f351-in-china-www-marketscreener-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/imlifidase-s-fda-approval-is-on-hold-but-not-because-of-clinical-safety-or-effectiveness-concerns-medical-daily.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/fda-updates-obesity-drug-trial-guidance-discontinuation-rates-now-key-design-factor-the-clinical-trial-vanguard.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/lawmakers-introduce-bipartisan-bill-to-ban-betting-on-clinical-trial-results-and-fda-drug-approvals-medical-daily.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/cdsco-approval-for-cystic-fibrosis-drug-et-manufacturing.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -41,6 +46,7 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/glenmark-s-isb-2301-cancer-drug-gets-usfda-approval-for-study-rediff-moneywiz.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/akums-wins-cdsco-approval-for-cystic-fibrosis-drug-bw-healthcare-world.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/smoothbore-breathing-system.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/psychedelic-medicines-face-another-challenge-beyond-fda-approval-drug-discovery-news.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/akums-gets-cdsco-nod-for-cystic-fibrosis-drug-ivacaftor-in-india-rediff-moneywiz.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/akums-strengthens-specialty-therapeutics-portfolio-with-cdsco-approval-for-cystic-fibrosis-drug-manufacturing-in-india.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/maria-lamas-head-of-spain-s-drug-regulator-to-be-ema-s-new-executive-director-bioworld-news.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -49,10 +55,4 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/eli-lilly-retracts-announcement-of-e-u-approval-for-its-weight-loss-pill-quartz.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/6-glp-1-safety-actions-the-fda-took-in-2026-becker-s-hospital-review.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/fda-proposes-drug-stability-guidance-relevant-to-pasadena-biotech-companies-pasadena-now.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/plant-based-butter-recalled-over-yeast-mold-and-e-coli-concerns-receives-fda-risk-classification-abc-news-breaking.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/flowers-foods-bread-recall-shows-how-foreign-object-recalls-work-qz-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/walmart-canned-peaches-recall-us-fda-issues-class-ii-recall-for-new-york-texas-pennsylvania-virginia-the-economi.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/cdsco-calls-for-nationwide-display-of-national-narcotics-helpline-1933-at-pharmacies-medical-dialogues.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/trume-natural-bcaa-s-electrolytes-out-of-specifications-ingredients.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/infinity-ammonia-reagent-for-beckman-coulter-au-chemistry-analyzers.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
 </urlset>
