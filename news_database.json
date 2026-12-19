@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T14:41:40.926812+00:00",
+  "last_updated": "2026-12-19T18:51:50.647597+00:00",
   "total_items": 50,
   "items": [
     {
@@ -414,6 +414,24 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTF9NUzk4R3F2LTF3Z28yRWlKY3VtZDVSY3lrLUYxWTJWOVJoZ1lLNmhpTUxTOHlCbXctakRUczB3Z0NadzdpRU5rX3loYjhZM2Q2RlptMTFfdHpEN3FqSkRyU0V6TE9va1RETDc0M2tGbnRGU2RSUnMyLU5lcDJPVkp4WkZaMXJJZjZRTmV3S3VmbDJFTzRROGdlZGR1TmVDd3M2bElYYlRmMVJxTjBFb18zMS1mNlJBYkFiajAzc2o0Q3dvY0lqNzFJVQ?oc=5",
       "fetched_at": "2026-12-18T07:13:57.696880+00:00",
+      "is_long_form": false
+    },
+    {
+      "id": "90ef2d4ecf70",
+      "title": "CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity - Fierce Pharma",
+      "slug": "cagrisema-becomes-glemway-as-novo-fda-nod-brings-amylin-combo-approach-to-obesity-fierce-pharma",
+      "date": "2026-12-17",
+      "category": "Drug Approval",
+      "severity": "Low",
+      "summary": "<p>Title: CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity - Fierce Pharma\nSource: Google News\nDate: Thu, 17 Dec 2026 22:30:40 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity - Fierce Pharma",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5",
+      "fetched_at": "2026-12-19T18:51:32.195362+00:00",
       "is_long_form": false
     },
     {
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzlLb3JkNEdxbVNCNGRBWTUtSGt1NEZrZVBlSmRXMC1KdDNITlVyazZGcUlfcmxOazRuTzlaRXNEMHYyZEhxNUJXRUtjeUJ4eFNnV21hWHdJTC03RFdLeWRLd2V5enZtenREU3d5clJXREdGM3JpczAtTTVYTFVETUw4R25RZHBvR2ZQVE5sSmZUY1E?oc=5",
       "fetched_at": "2026-12-17T16:57:47.406623+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "489c5b4a94ca",
-      "title": "FDA proposes drug stability guidance relevant to Pasadena biotech companies - Pasadena Now",
-      "slug": "fda-proposes-drug-stability-guidance-relevant-to-pasadena-biotech-companies-pasadena-now",
-      "date": "2026-12-16",
-      "category": "Guidance",
-      "severity": "Low",
-      "summary": "<p>Title: FDA proposes drug stability guidance relevant to Pasadena biotech companies - Pasadena Now\nSource: Google News\nDate: Wed, 16 Dec 2026 13:39:32 GMT</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "FDA proposes drug stability guidance relevant to Pasadena biotech companies - Pasadena Now",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM205N1RQLUlhSk1WdTkxMFFhdV9UWTA5YjhYeVFhdU9PeUpUNUw2alFZWEJZcGwxeDVjbWFHeWJuUmRSVmVRMzI5cldHRDFOWGwzdloyMkRMYkpkZDB2NWNlSmx5TWtFQ1M1VE1sUEZZR1JmT2pWRWEzVXJXV2VvZGdvV0V3Vm1QSEp4UENlNFdKR2xjRXNsTXl5aWIwd1Y5amJGbXhVWUhmSTR6Yk5NUFlhMA?oc=5",
-      "fetched_at": "2026-12-17T10:35:27.032315+00:00",
       "is_long_form": false
     }
   ]
