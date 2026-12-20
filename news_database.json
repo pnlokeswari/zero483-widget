@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T13:48:22.566254+00:00",
+  "last_updated": "2026-12-20T18:52:04.092615+00:00",
   "total_items": 50,
   "items": [
     {
@@ -144,6 +144,24 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHVtOTBjc1c2TlZadTNwMkx3TDRPRzZRX2dVV1Y4YWhpeF9ZOGh1ai1tclQzYV9oOWpiZGV1N1lCaktWeFd0ZXB4ZUVxYk90azg3emhvcWlub3QyYlRlQ3JwMkxmRG01cGhrVTNiNnRKYmVqWFJtXzdIMFlYZzVhSVZRa2pmYy0yel9FZEhWc2VRUmgyNjJVaXpKb2s2NFVwREc3aEZNdFQ4VzlsQTN5cXByVXNySGVhWmlDdnFIXzhCUVJlZnc?oc=5",
       "fetched_at": "2026-12-19T08:37:56.978632+00:00",
+      "is_long_form": false
+    },
+    {
+      "id": "72c1f413fe6e",
+      "title": "US FDA Issues Form 483 With 9 Observations to Aurobindo Pharma's Eugia Unit - scanx.trade",
+      "slug": "us-fda-issues-form-483-with-9-observations-to-aurobindo-pharma-s-eugia-unit-scanx-trade",
+      "date": "2026-12-18",
+      "category": "Form 483",
+      "severity": "High",
+      "summary": "<p>Title: US FDA Issues Form 483 With 9 Observations to Aurobindo Pharma's Eugia Unit - scanx.trade\nSource: Google News\nDate: Fri, 18 Dec 2026 20:53:19 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "US FDA Issues Form 483 With 9 Observations to Aurobindo Pharma's Eugia Unit - scanx.trade",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWZNbXVZckVFQU9uMlFzUjdHME5sVXowT092U2JYZGR4ZWMxNmJQVW5CSDBFMTNBT0l1cGlZa2NyeDVCVG1iSVVGYVktcnQ5SkxhUEo0VERaNlVHVUdSbWZwX2d3U1V2a3FuR3RGUlNEM2k5SDZZNU4xeXBOSDUwbC1hU0NmYzh2YlNLdzB0Qkh1TllWWUpxR09rajlGRjNzQ2hoWHRxQzNZT3oxdEtkSGV1em1jR3pRLTU1bUtmbFdIVkJ1cWJhZGU4Vjk?oc=5",
+      "fetched_at": "2026-12-20T18:52:02.287128+00:00",
       "is_long_form": false
     },
     {
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYVBjeXF0SXdza2R3MEtWcUJTOE1EVzVZUk8wc2haeGdVWWlUUUNENTJoTzBydmZVMm5sZ2xUQWZzeVpjUlQ5Yks2bmN2aFZNU2l4a212SDF4Q09QWmJJVUs0LU11bi1YbHJKMFYzNS1UczBVVjNObkU5VF9sbGpIbkxqYmI2Zm53Y0RlTlNnMUxEZkxlcXRkSURRQ1V2dVh4RkxPSjlDaHJ5M3hpSWhDUnIwQ3A1bm8?oc=5",
       "fetched_at": "2026-12-18T19:17:58.301160+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "e4f42596c0b5",
-      "title": "FDA Provides Insight On Research And Drug Approval For Cannabis Products - Legal 500",
-      "slug": "fda-provides-insight-on-research-and-drug-approval-for-cannabis-products-legal-500",
-      "date": "2026-12-16",
-      "category": "Drug Approval",
-      "severity": "Low",
-      "summary": "<p>Title: FDA Provides Insight On Research And Drug Approval For Cannabis Products - Legal 500\nSource: Google News\nDate: Wed, 16 Dec 2026 05:46:40 GMT</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "FDA Provides Insight On Research And Drug Approval For Cannabis Products - Legal 500",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTFNBUUI0MUlqTVFuaWxaSHUxOU1tUnNjTWlCTFZjUTJOZktWZDhnQWdIN3Zqd2g4TkxzbTMwNzFYc1d0X3ZteXlRdTExdHQxRVVBYjVaRXA0Yks2b01fVmg3eE0zc21YdEI3UHhKT1lYT2dyQXpMVU1wNUVieWZEc2ZheDdfNmdpaGx5b2QwY09DcWd1a0ZZUUV1MV9HUFhoM085OVozdGdodnF4MHlheFlnV1F0M0FmRG1HeDB4ZzhJWWJta1pUM3pKVGVtMG1EUWQwOA?oc=5",
-      "fetched_at": "2026-12-18T01:00:48.842024+00:00",
       "is_long_form": false
     }
   ]
