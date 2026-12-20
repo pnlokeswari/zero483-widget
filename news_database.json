@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-19T22:33:59.415843+00:00",
+  "last_updated": "2026-12-20T01:28:03.499978+00:00",
   "total_items": 50,
   "items": [
+    {
+      "id": "bff5f9cfd6b6",
+      "title": "Food and Drug Administration Safety and Innovation Act (S. 3187 / H.R. 5651) - House.gov",
+      "slug": "food-and-drug-administration-safety-and-innovation-act-s-3187-h-r-5651-house-gov",
+      "date": "2026-12-19",
+      "category": "Drug Shortage",
+      "severity": "Medium",
+      "summary": "<p>Title: Food and Drug Administration Safety and Innovation Act (S. 3187 / H.R. 5651) - House.gov\nSource: Google News\nDate: Sat, 19 Dec 2026 18:50:30 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "Food and Drug Administration Safety and Innovation Act (S. 3187 / H.R. 5651) - House.gov",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10TW9BMUU0TnEtSWQySFp2OVZCSUIzbDJEYXkwMHI4cms5MmJ4M2hTQ0RXVjlsSHc4amZnQUdFX2RwSEk5ZkRodkxLdzlsaWVUOXl4cUFXUFkwT0xsR2c4S2Ewckl3QW82cGctUTFNTUJ1b3BWbVVTN01NcGl6eHc?oc=5",
+      "fetched_at": "2026-12-20T01:27:29.864653+00:00",
+      "is_long_form": false
+    },
     {
       "id": "f42d3929a57c",
       "title": "Hansa Biopharma wins EMA validation for Full EU approval of Idefirix - Investing.com",
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5icmcxZUJjNklXVWZXWlEzaG40dV9yOGtWMXV0S3VocjAtMFVoeHJ6N0xucWxNRUU4RTd4RmZneE9IQzBqSjFBUUNPcXROZ1JxVjMxU2JIYjRrcXhNOFhKY01GbkVPYUthNVRjNE1VU3pJNlE4bWFiUw?oc=5",
       "fetched_at": "2026-12-17T16:58:04.090516+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "be8e9fec311d",
-      "title": "6 GLP-1 safety actions the FDA took in 2026 - Becker's Hospital Review",
-      "slug": "6-glp-1-safety-actions-the-fda-took-in-2026-becker-s-hospital-review",
-      "date": "2026-12-16",
-      "category": "Adverse Event",
-      "severity": "High",
-      "summary": "<p>Title: 6 GLP-1 safety actions the FDA took in 2026 - Becker's Hospital Review\nSource: Google News\nDate: Wed, 16 Dec 2026 14:30:01 GMT</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "6 GLP-1 safety actions the FDA took in 2026 - Becker's Hospital Review",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzlLb3JkNEdxbVNCNGRBWTUtSGt1NEZrZVBlSmRXMC1KdDNITlVyazZGcUlfcmxOazRuTzlaRXNEMHYyZEhxNUJXRUtjeUJ4eFNnV21hWHdJTC03RFdLeWRLd2V5enZtenREU3d5clJXREdGM3JpczAtTTVYTFVETUw4R25RZHBvR2ZQVE5sSmZUY1E?oc=5",
-      "fetched_at": "2026-12-17T16:57:47.406623+00:00",
       "is_long_form": false
     }
   ]
