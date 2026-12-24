@@ -5,6 +5,10 @@
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/cdsco-nsq-alert-305-drug-samples-fail-november-quality-tests-ehealth-magazine.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/rhinorinse-by-rhinoclear-one-lot-recalled-due-to-bacterial-contamination.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/nitrogen-nf-affected-lot-was-released-to-market-without-adequate-testing.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/compass-pathways-depression-drug-approval-could-come-at-any-time-says-canaccord-analyst-sees-nearly-80-upside-in.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/fda-iowa-board-cite-provider-of-iowans-weight-loss-drugs-the-des-moines-register.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/plant-based-butter-recalled-over-yeast-mold-and-e-coli-concerns-receives-fda-risk-classification-abc-news-breaking.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/over-122k-cases-of-gatorade-recalled-due-to-undeclared-food-dyes-fda-says-abc-news-breaking-news-latest-news-and-v.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -22,6 +26,7 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/lotus-pharmaceutical-secures-first-u-s-505-b-2-drug-approval-cabozantinib-targets-2-billion-annual-market-biggo-f.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/vtrs-stock-rises-after-hours-on-fda-approval-for-non-opioid-pain-relief-drug-stocktwits.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/drug-shortage-amphetamine-aspartate-monohydrate-amphetamine-sulfate-dextroamphetamine-saccha.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/regulatory-tracker-takeda-sanofi-round-out-year-with-fda-label-expansions-fierce-pharma.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/takeda-wins-cdsco-nod-for-colorectal-cancer-drug-fruquintinib-pharma-economictimes-indiatimes-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/novo-nordisk-wins-fda-approval-for-new-weight-loss-drug-glemway-njbiz.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/chocolate-lentils-recalled-over-undeclared-milk-fda-newsnation.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -50,9 +55,4 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/beckman-coulter-au-immunochemistry-system-bicarbonate-co2-assay.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/are-your-medicines-safe-255-drug-samples-fail-quality-checks-8-found-mathrubhumi-english.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/cdsco-flags-53-drug-samples-including-oxytocin-paracetamol-as-nsq-in-november-2026-medical-dialogues.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/main-line-drug-developer-wins-first-fda-approval-the-business-journals.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/lorundrostat-gains-fda-approval-for-hypertension-treatment-tctmd-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/asymchem-achieves-regulatory-milestone-with-first-ema-coordinated-pre-approval-inspection-biopharma-apac.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/fda-approves-new-blood-pressure-drug-the-second-of-its-kind-for-uncontrolled-hypertension-cardiovascular-business.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/provider-of-iowans-weight-loss-drugs-cited-by-fda-and-state-licensing-board-iowa-capital-dispatch.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
 </urlset>
