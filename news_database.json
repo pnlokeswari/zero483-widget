@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-24T17:57:20.611870+00:00",
+  "last_updated": "2026-12-24T23:16:18.411315+00:00",
   "total_items": 50,
   "items": [
+    {
+      "id": "8953f8752f3b",
+      "title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Trea",
+      "slug": "fda-decision-watch-mineralys-eyes-first-drug-approval-gilead-s-cancer-therapy-faces-key-test-viatris-awaits-pain-trea",
+      "date": "2026-12-24",
+      "category": "Drug Approval",
+      "severity": "Low",
+      "summary": "<p>Title: FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict - Stocktwits\nSource: Google News\nDate: Thu, 24 Dec 2026 21:15:00 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Trea",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUkt3S1dCeTNCems0Z25haEJrYUZlbHFZSnM2cjFQWFFmZEFDdTdZcHlpdnotSlJxVnFJOWNsLUJVUTRQSmFUcnZJU3pRRnI1SGxEdl9YQzFLSlpqa1NtQkFQVGtzMHVCSUgzTWpYLUEtNWgtU1JpT3A1OE1tajFmUDdOTG5EcUVjN0xhVUwyYzl3SEY5LUcydW15U0JhZEY4MUhRWDdtZHhOdEx6bnpoZlJSTkt1WkVoVUZEWXdGVW5uNVhNYWZyMTYwb2RMckZ4OG04MjA5OHlDeXE4Tm81Y0hDcGhQRl9VbmhpWG1xRVBzYzdsSUhUQzhSMm9rbUV0T0tVR25kSW5wS3Z6S1RCVHVfZzdTV20ya29KZGdTdw?oc=5",
+      "fetched_at": "2026-12-24T23:15:59.728421+00:00",
+      "is_long_form": false
+    },
     {
       "id": "67a8b2732c63",
       "title": "CDSCO NSQ Alert: 305 Drug Samples Fail November Quality Tests - eHealth Magazine",
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmhNNFlHTU5ESmVMOUZZUndqNGlfSnpVZ0NTeWRKb2xuRTRFZU43d043SXhseXhnNmRQZUczYTRtR2F5eFI0aFR3aE5IR2xpRGpjRkZwRjI5dnBVQ0F4Q2pmeDhHZTM5eGR2QnZrWVFnVi1PLUlPenFPTkl4Nlh0V3Zoa2puOExuODBGbUVCTGM0d216c1Y1TFpaNnpQalJMcG9TZUhHR01NckFITS1FblFGOXloMWvSAbwBQVVfeXFMT0drT29qNlUtVTdIVTFxYTRwMUMwWFc3Y2VLYXJ2U1FMQVVnZ0I4a3ZTUjJmZ3RoNWtwUzRRODZBbDZFcmNZOHFPaWVBdzMzUGFNVWl5VERJeHVDVEVDZEpNZHE3S3R3ZUM0QVI1ZWhMa1pjV1czMjlKOE50RTFXQ3poR0FMWE9jZ0llS2wtbnBrWTdPbGhaa29nWEd1Z0xjZHhkd2NYc3FqcWxGZ2UxYnBpUVZ0QkxOVE14c2Y?oc=5",
       "fetched_at": "2026-12-24T10:57:31.191772+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "eac7278fb7ea",
-      "title": "CDSCO Flags 53 Drug Samples Including Oxytocin, Paracetamol as NSQ in November 2026 - Medical Dialogues",
-      "slug": "cdsco-flags-53-drug-samples-including-oxytocin-paracetamol-as-nsq-in-november-2026-medical-dialogues",
-      "date": "2026-12-21",
-      "category": "Recall",
-      "severity": "High",
-      "summary": "<p>Title: CDSCO Flags 53 Drug Samples Including Oxytocin, Paracetamol as NSQ in November 2026 - Medical Dialogues\nSource: CDSCO India\nDate: Mon, 21 Dec 2026 12:30:44 GMT</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "CDSCO Flags 53 Drug Samples Including Oxytocin, Paracetamol as NSQ in November 2026 - Medical Dialogues",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNzBxTXlmZlZUQUlHem5kNl9wbnJVUVhXaklmVFQ5S05NeHRINHJ4aWoyYkZRaURlTzR1Rzc3MnhTazBySzVESFNPdHRtZUlVQkhlMjZodE5sZXU5SjNXU2pDTDduSGk1NUE2V0dGeGY2Rzl6ZDJQWkJpMFpkSFl3MFFyR0xWUGpZV2JZSXh5TEstMTcyLS1lUEg2OXNZZHVDaDE0TUZOQ19Udzc5Y0ZtZGVpdUZTTFluSUQyNHlUZEpaVEl1WkFYSHREZUN4cHo0eXVwQdIB2gFBVV95cUxOOGtkQTFhSGJQaVBiSzFMWDQ3bTdnb2pick9MX0lFLWhqd0s4YnY4aGdUbXFSbHl0X1dYaHJPTW9wSUlyNVN2Xy1DaHQ1OW5jdXVJUm00MUZoZkFjUktpWldpYW1MTDI4eUtyRlVudzhiLUZxc1h1alhTTnNfWjFHLVpSUmlTMUtHd3BaMmhmSGxTY1duYkE3MUhKZjkySm1sa0NnNHJjalZnek1FSXdmSlJ2S29RX2RDZmZyVER5NG96QlNudFdJa0F6X2ZHSWd6NHhHVzRLUDdkUQ?oc=5",
-      "fetched_at": "2026-12-24T03:43:51.448374+00:00",
       "is_long_form": false
     }
   ]
