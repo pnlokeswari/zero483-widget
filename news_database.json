@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-25T23:13:18.336893+00:00",
+  "last_updated": "2026-12-26T03:23:36.359053+00:00",
   "total_items": 50,
   "items": [
+    {
+      "id": "0a4ae69bbd12",
+      "title": "Ozempic, Mounjaro Linked To 68 US Deaths Associated With Pancreatitis - Health and Me",
+      "slug": "ozempic-mounjaro-linked-to-68-us-deaths-associated-with-pancreatitis-health-and-me",
+      "date": "2026-12-25",
+      "category": "Adverse Event",
+      "severity": "High",
+      "summary": "<p>Title: Ozempic, Mounjaro Linked To 68 US Deaths Associated With Pancreatitis - Health and Me\nSource: Google News\nDate: Fri, 25 Dec 2026 06:55:10 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "Ozempic, Mounjaro Linked To 68 US Deaths Associated With Pancreatitis - Health and Me",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkhTX0tLR0dDeFBPRFc4TkRwbUVFaE1EaWRwM0c4S3BVZEVmUTRyNHNJcVVjclh6T1NfOVBuNEx5alVQNVJjc0NWMERmOVJWMmRBQUVMUGpiaWI3b1B6OHFxVHUycXZGZ1VTWjhQWk5rLXVZRzNKb19HTy1jOVpITVlPdi1HTlpVd1dRU2xaSVNkXzFONUEzZ2NfdkQ5UU5xX2R2Vmw3WWxGeGl6VTFYVWpYRGJjSDYtSmVzMkRqUVN4T0MwVE1ja1ZB?oc=5",
+      "fetched_at": "2026-12-26T03:23:33.717050+00:00",
+      "is_long_form": false
+    },
     {
       "id": "423ec69e660a",
       "title": "Psychedelic Depression Drug Could Get FDA Approval in 2027: What to Know - Newsweek",
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "http://rsams-drupal-nginx/en/alert-recall/farawavetm-pulsed-field-ablation-catheters",
       "fetched_at": "2026-12-22T01:54:00.778396+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "5010643ec50b",
-      "title": "Beckman Coulter AU Immunochemistry System - Bicarbonate (CO2) Assay",
-      "slug": "beckman-coulter-au-immunochemistry-system-bicarbonate-co2-assay",
-      "date": "2026-12-22",
-      "category": "Recall",
-      "severity": "High",
-      "summary": "<p>Title: Beckman Coulter AU Immunochemistry System - Bicarbonate (CO2) Assay\nSource: Health Canada\nDate: 2026-12-21T12:00:00</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "Beckman Coulter AU Immunochemistry System - Bicarbonate (CO2) Assay",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "http://rsams-drupal-nginx/en/alert-recall/beckman-coulter-au-immunochemistry-system-bicarbonate-co2-assay-1",
-      "fetched_at": "2026-12-22T01:53:55.765003+00:00",
       "is_long_form": false
     }
   ]
