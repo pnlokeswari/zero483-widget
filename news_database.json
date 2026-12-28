@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-27T23:17:00.114685+00:00",
+  "last_updated": "2026-12-28T03:20:41.818272+00:00",
   "total_items": 50,
   "items": [
+    {
+      "id": "71eadd63a7fa",
+      "title": "FDA investigating deaths involving dementia drugs - Taipei Times",
+      "slug": "fda-investigating-deaths-involving-dementia-drugs-taipei-times",
+      "date": "2026-12-27",
+      "category": "Adverse Event",
+      "severity": "High",
+      "summary": "<p>Title: FDA investigating deaths involving dementia drugs - Taipei Times\nSource: Google News\nDate: Sun, 27 Dec 2026 16:00:00 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "FDA investigating deaths involving dementia drugs - Taipei Times",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RdzRhd2ZpVmFLVG5uOXhCWUdLcVFuRDBEdXg3TWhkNWd6LS01LXlXaklDWEFLbDdTTTgyZ28xUlZ5bGRZTFgzTVpURkhiWVM4Mm1MdUJIVjNDRXllVFJTRG84UF9kQ0d5bWVlWlVVNW9tbkI0RWl1TWZR?oc=5",
+      "fetched_at": "2026-12-28T03:20:39.479630+00:00",
+      "is_long_form": false
+    },
     {
       "id": "5373f1047277",
       "title": "Baxter's imported peritoneal dialysis fluid fails sterility and description tests, J&K alerts CDSCO - The Economic Times",
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5",
       "fetched_at": "2026-12-22T09:34:50.102176+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "415f4fdae396",
-      "title": "Zealand Pharma's dasiglucagon gets new chance at FDA approval - MedWatch",
-      "slug": "zealand-pharma-s-dasiglucagon-gets-new-chance-at-fda-approval-medwatch",
-      "date": "2026-12-22",
-      "category": "Drug Approval",
-      "severity": "Low",
-      "summary": "<p>Title: Zealand Pharma's dasiglucagon gets new chance at FDA approval - MedWatch\nSource: Google News\nDate: Tue, 22 Dec 2026 07:19:40 GMT</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "Zealand Pharma's dasiglucagon gets new chance at FDA approval - MedWatch",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LbEM4M0NWQ2FGV3ZvX3R0LURWODR0UVl0MHJaR2dvSFJfY2N3YWJDNHZQT2tBMHQxYjk4SnFpd2JhN3BfZkRxSHdSaVRVUVBKMEFudEt4UzdUbXVobllzc2Q2dDJBNFM2NC1sVDVRZw?oc=5",
-      "fetched_at": "2026-12-22T09:34:45.087499+00:00",
       "is_long_form": false
     }
   ]
