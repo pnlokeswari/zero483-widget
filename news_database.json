@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-28T23:00:54.560917+00:00",
+  "last_updated": "2026-12-29T04:59:04.804173+00:00",
   "total_items": 50,
   "items": [
+    {
+      "id": "c5f2265ca12f",
+      "title": "New hypertension drug gets US FDA approval: Can it help patients whose BP remains high despite multiple medicines? - The",
+      "slug": "new-hypertension-drug-gets-us-fda-approval-can-it-help-patients-whose-bp-remains-high-despite-multiple-medicines-the",
+      "date": "2026-12-29",
+      "category": "Drug Approval",
+      "severity": "Low",
+      "summary": "<p>Title: New hypertension drug gets US FDA approval: Can it help patients whose BP remains high despite multiple medicines? - The Indian Express\nSource: Google News\nDate: Tue, 29 Dec 2026 02:08:19 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "New hypertension drug gets US FDA approval: Can it help patients whose BP remains high despite multiple medicines? - The",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5",
+      "fetched_at": "2026-12-29T04:58:46.754985+00:00",
+      "is_long_form": false
+    },
     {
       "id": "db3ad6b1eff9",
       "title": "Drug Shortage: Lisdexamfetamine Dimesylate Tablet, Chewable",
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/medtronic-ndi-passive-spherestm",
       "fetched_at": "2026-12-22T17:16:28.897713+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "6714b9fbad86",
-      "title": "Great White Gold Carbide Bur GWSL 557",
-      "slug": "great-white-gold-carbide-bur-gwsl-557",
-      "date": "2026-12-22",
-      "category": "Recall",
-      "severity": "High",
-      "summary": "<p>Title: Great White Gold Carbide Bur GWSL 557\nSource: Health Canada\nDate: 2026-12-22T12:00:00</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "Great White Gold Carbide Bur GWSL 557",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/great-white-gold-carbide-bur-gwsl-557",
-      "fetched_at": "2026-12-22T17:16:23.886443+00:00",
       "is_long_form": false
     }
   ]
