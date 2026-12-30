@@ -5,6 +5,7 @@
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>\n    <loc>https://alerts.zero483.com/alerts/prospera-rm-spinal-cord-stimulator-gains-fda-approval-for-chronic-pain-hcp-live.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/fda-guidance-clinical-pipelines-and-the-emerging-deal-landscape-of-psychedelic-therapeutics-december-2026-update-j.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/medline-shares-fall-after-us-fda-warning-letter-cites-drug-testing-violations-marketscreener-com.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/lotus-pharma-s-first-oral-oncology-product-receives-us-fda-approval-under-505-b-2-regulatory-pathway-biospectrum-asi.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
@@ -54,5 +55,4 @@
   <url>\n    <loc>https://alerts.zero483.com/alerts/priceline-founder-s-stamford-startup-wins-initial-fda-approval-in-bid-to-replace-glass-vials-hartford-business-journal.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/mineralys-faces-uphill-battle-against-astrazeneca-despite-blood-pressure-drug-approval-proactive-financial-news.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
   <url>\n    <loc>https://alerts.zero483.com/alerts/cdsco-flags-human-rabies-vaccine-telma-am-batches-as-suspected-spurious-medical-dialogues.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
-  <url>\n    <loc>https://alerts.zero483.com/alerts/cardinal-health-cardiac-implant-pack.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>
 </urlset>

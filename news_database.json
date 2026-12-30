@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-29T21:35:55.385700+00:00",
+  "last_updated": "2026-12-30T02:16:13.769752+00:00",
   "total_items": 50,
   "items": [
+    {
+      "id": "c76f02344d5e",
+      "title": "Prospera RM+ Spinal Cord Stimulator Gains FDA Approval for Chronic Pain - HCP Live",
+      "slug": "prospera-rm-spinal-cord-stimulator-gains-fda-approval-for-chronic-pain-hcp-live",
+      "date": "2026-12-29",
+      "category": "Drug Approval",
+      "severity": "Low",
+      "summary": "<p>Title: Prospera RM+ Spinal Cord Stimulator Gains FDA Approval for Chronic Pain - HCP Live\nSource: Google News\nDate: Tue, 29 Dec 2026 22:36:06 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "Prospera RM+ Spinal Cord Stimulator Gains FDA Approval for Chronic Pain - HCP Live",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHp2NHVsUW5QVXd1dUR4T2tNbGVRRkRCS3hkUXN5NnZPRHdubHlFNUpCMWdPa2RqTTVGVEVVaUlPamhwYl9xeGhsc21sdHVZR1VycEstQ2sxdVV4XzlWTl9NWmx0S05CenA2Yjhfdi1waUttN2pJRWhhdFo2bzlLYm9aMHdCVXRHY3lDUjUzUjY3cW9KYVpZY0lHamQ4VkNy?oc=5",
+      "fetched_at": "2026-12-30T02:15:55.171127+00:00",
+      "is_long_form": false
+    },
     {
       "id": "322cdc0e0f88",
       "title": "FDA Guidance, Clinical Pipelines, and the Emerging Deal Landscape of Psychedelic Therapeutics – December 2026 Update - J",
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWM1U3M1VUtnQlRTdHJacUJHNVI0SGt2eTZXRXB0T3VYX3VYV1E0bEItWFh6WFRnU09LcGdlVFhtWHhjZ3Q1V3dTcE05MkhuUzhuTEdEU0ZKTUR2dXBoM0haWE1Wb3dIZERhRlVlS25jYndLck1qdzdUOFZGVllvMDVzbWxoZWJ6ejY4LVFjSXZzMl9Wcll3RXR1Q2NRcWNSYzdZcEkzWlVBQlZXTmE3RkZBaEZZVE9xdlpzeUMzcWI5Y0RSZlHSAcsBQVVfeXFMTm1sSWZWMEZNbk1nX29WX0FSazQyN1Z4VktoZ0JVOFFfeDJ6ZlZwcW0tTzQwZ0ZMWER4SjdtYXlPUUJtczcyWTc1MHJKN3EzbFlDVVlTVHFQVFVpdUFzaEFFNGFTV24xVnQ1cndyaG5Yd2dBM3M4MW16MWNfMWh0SE1hdkwzZEZlYUJXdXdqMEV5VDJucy0wTFltTllhUkNIUFNHZzBob2FDTXVsUVBpbzEwcVV2X29DMDRtZjBOVEhsMHhiUWNWWEFUSVE?oc=5",
       "fetched_at": "2026-12-22T22:29:18.027394+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "0c5b1323dd05",
-      "title": "Cardinal Health - Cardiac Implant Pack",
-      "slug": "cardinal-health-cardiac-implant-pack",
-      "date": "2026-12-22",
-      "category": "Recall",
-      "severity": "High",
-      "summary": "<p>Title: Cardinal Health - Cardiac Implant Pack\nSource: Health Canada\nDate: 2026-12-22T12:00:00</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "Cardinal Health - Cardiac Implant Pack",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/cardinal-health-cardiac-implant-pack",
-      "fetched_at": "2026-12-22T22:29:11.830631+00:00",
       "is_long_form": false
     }
   ]
