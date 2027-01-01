@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-31T21:35:01.403018+00:00",
+  "last_updated": "2027-01-01T02:10:07.351885+00:00",
   "total_items": 50,
   "items": [
+    {
+      "id": "09afd203fce5",
+      "title": "Wicker introduces legislation to prioritize patient experience in drug approval process - Picayune Item",
+      "slug": "wicker-introduces-legislation-to-prioritize-patient-experience-in-drug-approval-process-picayune-item",
+      "date": "2027-01-01",
+      "category": "Drug Approval",
+      "severity": "Low",
+      "summary": "<p>Title: Wicker introduces legislation to prioritize patient experience in drug approval process - Picayune Item\nSource: Google News\nDate: Fri, 01 Jan 2027 00:02:27 GMT</p>",
+      "compliance_impact": "",
+      "key_actions": "",
+      "industry_context": "",
+      "seo_title": "Wicker introduces legislation to prioritize patient experience in drug approval process - Picayune Item",
+      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
+      "primary_company_name": null,
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0xNSzFQVW54M005TUd6Sk9BWlI3OFhMTV9uWW9ZczRDLV9oeHB0R1YwVlFzZHNQa0lHczBpNjdibUttTXFiemxzdHNVcUhaMzcwT1JFUFlVZlRjS185T0ZFTGp2cS13aEZtVXhzcDdIc1g2NmptWDFRSUpnN0QwWFJtNzFHNXRvYUpXVFpSaFNZZTdtV1QtWWtvaExPRjV6Ylo3ZVYzN2pLRUZJZ2o1R0tjeEVrWUozeFdWRGdn?oc=5",
+      "fetched_at": "2027-01-01T02:09:48.116496+00:00",
+      "is_long_form": false
+    },
     {
       "id": "b2b8b17f80bd",
       "title": "CDSCO Directs Biologics, Biosimilar Manufacturers, Importers to Report Adverse Events - Medical Dialogues",
@@ -882,24 +900,6 @@
       "primary_company_name": null,
       "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnpyMUxSRVkyX3loSDB0N0VhTWFZbFVEczI3T2taLWNVci1ySFo5dWEtQ3RGZFFKODhudmVTSkV5WUt4Z1FZRFlXcV93cjEySE5ya3FaMDNDNXZWUFhxZ0k4b3QxZTA4ZlZEYTRIdTdEZjhsTVZnSFdfUjRfY0hIc1hoMXY4SFVsUG1VTEFkZUk2REFKX281ZjR3cnpmdi1jYnRR0gGoAUFVX3lxTE9XaFl6TDdra3FTY012dHZqYlpBTDBiVzgzNlNZZkE5ZDN3Zko3YlFNdkRmVE91TlNHdHB1WnFkTHhjRjdiaUNtUUdsYXdqSGdVUHJOdE1BNHUwOGl5ZXpNRHVFMmxhXzFIbV9YdWtJd1dYT0ZSVFBCeXVGYmVvNHB4Sy1kbmk1X1Z6MHpNem9jMTVUQzRBeHF6V1lYN1hhZlhOelJ6R0tlMA?oc=5",
       "fetched_at": "2026-12-24T03:43:05.047577+00:00",
-      "is_long_form": false
-    },
-    {
-      "id": "411ed1c3561b",
-      "title": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More - MedShadow Foundatio",
-      "slug": "fda-recalls-and-warnings-potentially-nonsterile-glp-1s-hidden-drug-in-men-s-supplement-and-more-medshadow-foundatio",
-      "date": "2026-12-23",
-      "category": "Recall",
-      "severity": "High",
-      "summary": "<p>Title: FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More - MedShadow Foundation\nSource: Google News\nDate: Wed, 23 Dec 2026 20:26:21 GMT</p>",
-      "compliance_impact": "",
-      "key_actions": "",
-      "industry_context": "",
-      "seo_title": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More - MedShadow Foundatio",
-      "seo_description": "USFDA Pharma Update. Review the latest developments, market implications, and key takeaways.",
-      "primary_company_name": null,
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmR3M0NUOVNwVjRHODRGQzZBN1hUOFJrS19YUDF5VVM1TDNuSGoxZ2pJaFNfU2EtVXBIVlNBNHk1QXg0RmtIakxfMkV4VUc3Ym1yOGc3Q2lPQ1JMUWFwT2podndKQTJ1dmJsQ0FrTkhjNnpNaVNocng1d0QxdkZjNjFsTEhXMkxRUXpPb0JRRFVDTlBGV2k1WU5RenltOVMtZ0ZycEdvcG4zZTcwamNYRk0yWTRLNUYw?oc=5",
-      "fetched_at": "2026-12-24T03:43:00.025743+00:00",
       "is_long_form": false
     }
   ]
